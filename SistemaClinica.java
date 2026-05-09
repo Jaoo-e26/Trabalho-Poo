@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class SistemaClinica {
+public class SistemaClinica<Pagamento, Profissional> {
     //Abaixo, é apenas para ler o que o usuário digitar.
     public Scanner scanner = new Scanner(System.in);
     //Abaixo, criei um array de pacientes. Basicamente, a quantidade de pacientes que o sistema consegue armazenar.
@@ -62,7 +62,7 @@ public class SistemaClinica {
 
                 menuConsultas();
 
-            } else if (opao == 4) {
+            } else if (opcao == 4) {
 
                 menuAtendimentos();
 
@@ -86,6 +86,31 @@ public class SistemaClinica {
 
         }
 
+    }
+
+    private void menuRelatorios() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'menuRelatorios'");
+    }
+
+    private void menuPagamentos() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'menuPagamentos'");
+    }
+
+    private void menuAtendimentos() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'menuAtendimentos'");
+    }
+
+    private void menuConsultas() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'menuConsultas'");
+    }
+
+    private void menuProfissionais() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'menuProfissionais'");
     }
 
     //Aqui, começa o submenu de pacientes.
@@ -123,7 +148,7 @@ public class SistemaClinica {
 
             } else if (opcao == 2) {
 
-                cadastrarPacienteCompleto();
+                cadastrarPacienteMinimo();
 
             } else if (opcao == 3) {
 
@@ -135,7 +160,7 @@ public class SistemaClinica {
 
             } else if (opcao == 5) {
 
-                listarPacientes();
+                menuPacientes();
 
             } else if (opcao == 6) {
 
@@ -153,5 +178,37 @@ public class SistemaClinica {
 
         }
 
+    }
+
+    private void buscarPacienteNoMenu() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'buscarPacienteNoMenu'");
+    }
+
+    private void complementarPaciente() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'complementarPaciente'");
+    }
+
+    private void cadastrarPacienteMinimo() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'cadastrarPacienteMinimo'");
+    }
+
+    private void desativarPaciente() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'desativarPaciente'");
+    }
+
+    public Pagamento[] getPagamentos() {
+        return pagamentos;
+    }
+
+    public Profissional[] getProfissionais() {
+        return profissionais;
+    }
+
+    public void setProfissionais(Profissional[] profissionais) {
+        this.profissionais = profissionais;
     }
 }
