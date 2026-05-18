@@ -29,70 +29,55 @@ public class SistemaClinica {
 
 
     public void iniciar() {
-        //Abaixo, uma variável que armazena o número digitado pelo usuário. O avalor inicial é -1 para ser diferente de 0
-        //Diferente de 0, porque o loop while logo abaixo vai funcionar enquanto essa variável opcao for diferente de 0
         int opcao = -1;
-        //Abaixo, o loop while mantém o sistema funcionando enquanto o usuário não escolher a opcao 0
+
         while (opcao != 0) {
-
             System.out.println("\n===== CLÍNICA VIDAPLENA =====");
-
             System.out.println("1. Pacientes");
-
             System.out.println("2. Profissionais");
-
             System.out.println("3. Consultas");
-
             System.out.println("4. Atendimentos");
-
             System.out.println("5. Pagamentos");
-
             System.out.println("6. Relatórios");
-
             System.out.println("0. Encerrar");
-
             System.out.print("Escolha uma opção: ");
-            //Abaixo, serve pra ler o número que o usuário digitou e armazena na variável opcao
+
             opcao = scanner.nextInt();
-            //Abaixo, usei pra evitar que o Java "pule" a leitura por causa da quebra de linha gerada quando o usuário aperta Enter
             scanner.nextLine();
-            //As condicionais abaixo são para verificar qual o número digitado.
-            if (opcao == 1) {
 
-                menuPacientes();
+            switch (opcao) {
+                case 1:
+                    menuPacientes();
+                    break;
 
-            } else if (opcao == 2) {
+                case 2:
+                    menuProfissionais();
+                    break;
 
-                menuProfissionais();
+                case 3:
+                    menuConsultas();
+                    break;
 
-            } else if (opcao == 3) {
+                case 4:
+                    menuAtendimentos();
+                    break;
 
-                menuConsultas();
+                case 5:
+                    menuPagamentos();
+                    break;
 
-            } else if (opcao == 4) {
+                case 6:
+                    menuRelatorios();
+                    break;
 
-                menuAtendimentos();
+                case 0:
+                    System.out.println("Sistema encerrado.");
+                    break;
 
-            } else if (opcao == 5) {
-
-                menuPagamentos();
-
-            } else if (opcao == 6) {
-
-                menuRelatorios();
-
-            } else if (opcao == 0) {
-
-                System.out.println("Sistema encerrado.");
-
-            } else {
-
-                System.out.println("Opção inválida.");
-
+                default:
+                    System.out.println("Opção inválida. Tente novamente.");
             }
-
         }
-
     }
 
     private void menuRelatorios() {
